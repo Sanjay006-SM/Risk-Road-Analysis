@@ -1,0 +1,8 @@
+flask
+pandas
+folium
+requests
+phonenumbers
+opencage
+googlemaps
+beautifulsoup4

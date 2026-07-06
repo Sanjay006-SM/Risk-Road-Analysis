@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Risk Mapping System</title>
+</head>
+<body>
+    <h2>🚗 Smart Risk Mapping System</h2>
+    
+    <form method="POST">
+        Enter Your Current City: <input type="text" name="start" required><br><br>
+        Enter Destination City: <input type="text" name="dest" required><br><br>
+        <button type="submit">Get Route</button>
+    </form>
+    
+    {% if weather %}
+        <h3>🌍 Weather at Destination:</h3>
+        <p>🌡 Temperature: {{ weather.temp }} °C</p>
+        <p>💧 Humidity: {{ weather.humidity }} %</p>
+        <p>☁ Condition: {{ weather.condition }}</p>
+    {% endif %}
+
+    <iframe src="{{ url_for('static', filename='map.html') }}" width="100%" height="600"></iframe>
+</body>
+</html>

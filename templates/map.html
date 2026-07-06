@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_01e35d308fa4c872d41d503bb3ba4eb1 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_01e35d308fa4c872d41d503bb3ba4eb1" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_01e35d308fa4c872d41d503bb3ba4eb1 = L.map(
+                "map_01e35d308fa4c872d41d503bb3ba4eb1",
+                {
+                    center: [11.1271, 78.6569],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_a2c958ff2bb0aae17e04f81364215741 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_a2c958ff2bb0aae17e04f81364215741.addTo(map_01e35d308fa4c872d41d503bb3ba4eb1);
+        
+    
+            var marker_f555664eb1f72d96b35f53e1d0d85ad0 = L.marker(
+                [11.1085, 77.3411],
+                {
+}
+            ).addTo(map_01e35d308fa4c872d41d503bb3ba4eb1);
+        
+    
+            var icon_3f5059e0f94bd33eb75d7a509f1eb80a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f224d3467c11e2c5910c89f676abeef4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_63b32c0ab97a4bebaf92da24907aa659 = $(`<div id="html_63b32c0ab97a4bebaf92da24907aa659" style="width: 100.0%; height: 100.0%;"><b>Location:</b> Tiruppur<br><b>Accidents:</b> 18<br><b>Severity:</b> High<br><b>Weather:</b> Rainy<br><b>Road Type:</b> National Highway<br><b>Time:</b> Night<br><b>Risk Score:</b> 80<br><b>Recommendation:</b> Reduce speed below 50 km/h, use headlights</div>`)[0];
+                popup_f224d3467c11e2c5910c89f676abeef4.setContent(html_63b32c0ab97a4bebaf92da24907aa659);
+            
+        
+
+        marker_f555664eb1f72d96b35f53e1d0d85ad0.bindPopup(popup_f224d3467c11e2c5910c89f676abeef4)
+        ;
+
+        
+    
+    
+            marker_f555664eb1f72d96b35f53e1d0d85ad0.bindTooltip(
+                `<div>
+                     Tiruppur
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f555664eb1f72d96b35f53e1d0d85ad0.setIcon(icon_3f5059e0f94bd33eb75d7a509f1eb80a);
+            
+    
+            var marker_0b48dedfe820459257d3f59b81d5f9a2 = L.marker(
+                [11.0168, 76.9558],
+                {
+}
+            ).addTo(map_01e35d308fa4c872d41d503bb3ba4eb1);
+        
+    
+            var icon_2b6f586ebb4681d573f75e085deac606 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d940e010aab1f1bc0b27024d4c31c34c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_829a4a6635a88b71df30817f74888609 = $(`<div id="html_829a4a6635a88b71df30817f74888609" style="width: 100.0%; height: 100.0%;"><b>Location:</b> Coimbatore<br><b>Accidents:</b> 12<br><b>Severity:</b> Medium<br><b>Weather:</b> Clear<br><b>Road Type:</b> State Highway<br><b>Time:</b> Day<br><b>Risk Score:</b> 45<br><b>Recommendation:</b> Maintain regular speed, stay alert</div>`)[0];
+                popup_d940e010aab1f1bc0b27024d4c31c34c.setContent(html_829a4a6635a88b71df30817f74888609);
+            
+        
+
+        marker_0b48dedfe820459257d3f59b81d5f9a2.bindPopup(popup_d940e010aab1f1bc0b27024d4c31c34c)
+        ;
+
+        
+    
+    
+            marker_0b48dedfe820459257d3f59b81d5f9a2.bindTooltip(
+                `<div>
+                     Coimbatore
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0b48dedfe820459257d3f59b81d5f9a2.setIcon(icon_2b6f586ebb4681d573f75e085deac606);
+            
+    
+            var marker_f9322403b9c561c9feb45a5a9a0c9ee2 = L.marker(
+                [11.6643, 78.146],
+                {
+}
+            ).addTo(map_01e35d308fa4c872d41d503bb3ba4eb1);
+        
+    
+            var icon_967e66f6f323a1f20239ac70310cea4e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3af4e00dc6c5290d989a7727b1a83313 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aa187734ddefbeb125e8cd553b504d19 = $(`<div id="html_aa187734ddefbeb125e8cd553b504d19" style="width: 100.0%; height: 100.0%;"><b>Location:</b> Salem<br><b>Accidents:</b> 7<br><b>Severity:</b> Low<br><b>Weather:</b> Fog<br><b>Road Type:</b> District road<br><b>Time:</b> Night<br><b>Risk Score:</b> 70<br><b>Recommendation:</b> Drive slowly, keep fog lights on</div>`)[0];
+                popup_3af4e00dc6c5290d989a7727b1a83313.setContent(html_aa187734ddefbeb125e8cd553b504d19);
+            
+        
+
+        marker_f9322403b9c561c9feb45a5a9a0c9ee2.bindPopup(popup_3af4e00dc6c5290d989a7727b1a83313)
+        ;
+
+        
+    
+    
+            marker_f9322403b9c561c9feb45a5a9a0c9ee2.bindTooltip(
+                `<div>
+                     Salem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f9322403b9c561c9feb45a5a9a0c9ee2.setIcon(icon_967e66f6f323a1f20239ac70310cea4e);
+            
+    
+            var marker_8209cbdf67ae6ec2e3aa9ad0402f15b7 = L.marker(
+                [10.7905, 78.7047],
+                {
+}
+            ).addTo(map_01e35d308fa4c872d41d503bb3ba4eb1);
+        
+    
+            var icon_caab5cd54ec67a3ae5689b2ea575e9d2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b5080692ad326555683121532b02ba7a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1659ddfd88ab0283280d72997d3738d7 = $(`<div id="html_1659ddfd88ab0283280d72997d3738d7" style="width: 100.0%; height: 100.0%;"><b>Location:</b> Trichy<br><b>Accidents:</b> 22<br><b>Severity:</b> High<br><b>Weather:</b> Rainy<br><b>Road Type:</b> National Highway<br><b>Time:</b> Night<br><b>Risk Score:</b> 85<br><b>Recommendation:</b> Suggest < 45 km/h, avoid unsafe overtaking</div>`)[0];
+                popup_b5080692ad326555683121532b02ba7a.setContent(html_1659ddfd88ab0283280d72997d3738d7);
+            
+        
+
+        marker_8209cbdf67ae6ec2e3aa9ad0402f15b7.bindPopup(popup_b5080692ad326555683121532b02ba7a)
+        ;
+
+        
+    
+    
+            marker_8209cbdf67ae6ec2e3aa9ad0402f15b7.bindTooltip(
+                `<div>
+                     Trichy
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8209cbdf67ae6ec2e3aa9ad0402f15b7.setIcon(icon_caab5cd54ec67a3ae5689b2ea575e9d2);
+            
+    
+            var marker_607dac5031c7153a4feeeb81f91cc6f1 = L.marker(
+                [10.3673, 77.9803],
+                {
+}
+            ).addTo(map_01e35d308fa4c872d41d503bb3ba4eb1);
+        
+    
+            var icon_23bfa51be2ee856d006fdc8fe6dcbcd1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1b2d5d44e56f2b05848eb91e1ca7ecbd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_913d350a879e16fd74ac491d55532d19 = $(`<div id="html_913d350a879e16fd74ac491d55532d19" style="width: 100.0%; height: 100.0%;"><b>Location:</b> Dindigul<br><b>Accidents:</b> 15<br><b>Severity:</b> Medium<br><b>Weather:</b> Clear<br><b>Road Type:</b> State Highway<br><b>Time:</b> Day<br><b>Risk Score:</b> 50<br><b>Recommendation:</b> Normal speed, maintain lane discipline</div>`)[0];
+                popup_1b2d5d44e56f2b05848eb91e1ca7ecbd.setContent(html_913d350a879e16fd74ac491d55532d19);
+            
+        
+
+        marker_607dac5031c7153a4feeeb81f91cc6f1.bindPopup(popup_1b2d5d44e56f2b05848eb91e1ca7ecbd)
+        ;
+
+        
+    
+    
+            marker_607dac5031c7153a4feeeb81f91cc6f1.bindTooltip(
+                `<div>
+                     Dindigul
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_607dac5031c7153a4feeeb81f91cc6f1.setIcon(icon_23bfa51be2ee856d006fdc8fe6dcbcd1);
+            
+    
+            var marker_d2bb6c0d1ab47f42452aaa0e07a14d38 = L.marker(
+                [11.3428, 77.7274],
+                {
+}
+            ).addTo(map_01e35d308fa4c872d41d503bb3ba4eb1);
+        
+    
+            var icon_5656e21308c1cea4b01dbedb46258f47 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_199711f147415024dc8e378d015b5b52 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8e2c738723ef5a1b4d068073f0a2fb79 = $(`<div id="html_8e2c738723ef5a1b4d068073f0a2fb79" style="width: 100.0%; height: 100.0%;"><b>Location:</b> Erode<br><b>Accidents:</b> 19<br><b>Severity:</b> High<br><b>Weather:</b> Rainy<br><b>Road Type:</b> National Highway<br><b>Time:</b> Night<br><b>Risk Score:</b> 82<br><b>Recommendation:</b> Slow down (under 50), use headlights</div>`)[0];
+                popup_199711f147415024dc8e378d015b5b52.setContent(html_8e2c738723ef5a1b4d068073f0a2fb79);
+            
+        
+
+        marker_d2bb6c0d1ab47f42452aaa0e07a14d38.bindPopup(popup_199711f147415024dc8e378d015b5b52)
+        ;
+
+        
+    
+    
+            marker_d2bb6c0d1ab47f42452aaa0e07a14d38.bindTooltip(
+                `<div>
+                     Erode
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d2bb6c0d1ab47f42452aaa0e07a14d38.setIcon(icon_5656e21308c1cea4b01dbedb46258f47);
+            
+    
+            var marker_208a94b14b191210f73be597ebfb0469 = L.marker(
+                [10.9903, 77.33],
+                {
+}
+            ).addTo(map_01e35d308fa4c872d41d503bb3ba4eb1);
+        
+    
+            var icon_64c358bdcae2d56296c319e87e23de12 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ac5642ebe4f372beb81fb33546b3ea6e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_85cf1eb3bd5becdd02075fdf6bc033be = $(`<div id="html_85cf1eb3bd5becdd02075fdf6bc033be" style="width: 100.0%; height: 100.0%;"><b>Location:</b> Pollachi<br><b>Accidents:</b> 9<br><b>Severity:</b> Low<br><b>Weather:</b> Clear<br><b>Road Type:</b> Rural road<br><b>Time:</b> Day<br><b>Risk Score:</b> 30<br><b>Recommendation:</b> Regular driving, stay careful</div>`)[0];
+                popup_ac5642ebe4f372beb81fb33546b3ea6e.setContent(html_85cf1eb3bd5becdd02075fdf6bc033be);
+            
+        
+
+        marker_208a94b14b191210f73be597ebfb0469.bindPopup(popup_ac5642ebe4f372beb81fb33546b3ea6e)
+        ;
+
+        
+    
+    
+            marker_208a94b14b191210f73be597ebfb0469.bindTooltip(
+                `<div>
+                     Pollachi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_208a94b14b191210f73be597ebfb0469.setIcon(icon_64c358bdcae2d56296c319e87e23de12);
+            
+    
+            var marker_e89467d9fc60f4f6d51c514435400dcd = L.marker(
+                [11.1271, 78.6569],
+                {
+}
+            ).addTo(map_01e35d308fa4c872d41d503bb3ba4eb1);
+        
+    
+            var icon_34fa7fab808892129702851e76803850 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_21fc89ea2e54e266fa09adf3f6a24184 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_28bc1ea28d390f0066b84923e7c07b7c = $(`<div id="html_28bc1ea28d390f0066b84923e7c07b7c" style="width: 100.0%; height: 100.0%;"><b>Location:</b> Namakkal<br><b>Accidents:</b> 13<br><b>Severity:</b> Medium<br><b>Weather:</b> Clear<br><b>Road Type:</b> State Highway<br><b>Time:</b> Day<br><b>Risk Score:</b> 48<br><b>Recommendation:</b> Moderate speed, be alert</div>`)[0];
+                popup_21fc89ea2e54e266fa09adf3f6a24184.setContent(html_28bc1ea28d390f0066b84923e7c07b7c);
+            
+        
+
+        marker_e89467d9fc60f4f6d51c514435400dcd.bindPopup(popup_21fc89ea2e54e266fa09adf3f6a24184)
+        ;
+
+        
+    
+    
+            marker_e89467d9fc60f4f6d51c514435400dcd.bindTooltip(
+                `<div>
+                     Namakkal
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e89467d9fc60f4f6d51c514435400dcd.setIcon(icon_34fa7fab808892129702851e76803850);
+            
+    
+            var marker_24e5e3ce2728c23385638cb6f639b7a1 = L.marker(
+                [10.957, 78.08],
+                {
+}
+            ).addTo(map_01e35d308fa4c872d41d503bb3ba4eb1);
+        
+    
+            var icon_8e2b3b193d2bf6184d8c8f9f7c58cfb9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3545967756091c35965b178cb9c3439f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eeb600330f2ff39d7abab1b4befe1122 = $(`<div id="html_eeb600330f2ff39d7abab1b4befe1122" style="width: 100.0%; height: 100.0%;"><b>Location:</b> Karur<br><b>Accidents:</b> 16<br><b>Severity:</b> Medium<br><b>Weather:</b> Rainy<br><b>Road Type:</b> National Highway<br><b>Time:</b> Evening<br><b>Risk Score:</b> 60<br><b>Recommendation:</b> Slightly reduce speed, use headlights</div>`)[0];
+                popup_3545967756091c35965b178cb9c3439f.setContent(html_eeb600330f2ff39d7abab1b4befe1122);
+            
+        
+
+        marker_24e5e3ce2728c23385638cb6f639b7a1.bindPopup(popup_3545967756091c35965b178cb9c3439f)
+        ;
+
+        
+    
+    
+            marker_24e5e3ce2728c23385638cb6f639b7a1.bindTooltip(
+                `<div>
+                     Karur
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_24e5e3ce2728c23385638cb6f639b7a1.setIcon(icon_8e2b3b193d2bf6184d8c8f9f7c58cfb9);
+            
+    
+            var marker_8fd742e70af80fbe5fbd37700998bac1 = L.marker(
+                [11.2213, 78.1652],
+                {
+}
+            ).addTo(map_01e35d308fa4c872d41d503bb3ba4eb1);
+        
+    
+            var icon_bef9a1d5f1b36d2ea061c6c29093e93c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e261401fae80dede9120dad19fc6a015 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ceaa13bd1b9b4aaddf88e482e88b64b6 = $(`<div id="html_ceaa13bd1b9b4aaddf88e482e88b64b6" style="width: 100.0%; height: 100.0%;"><b>Location:</b> Dharmapuri<br><b>Accidents:</b> 8<br><b>Severity:</b> Low<br><b>Weather:</b> Fog<br><b>Road Type:</b> Rural road<br><b>Time:</b> Night<br><b>Risk Score:</b> 68<br><b>Recommendation:</b> Use fog lights, drive slowly</div>`)[0];
+                popup_e261401fae80dede9120dad19fc6a015.setContent(html_ceaa13bd1b9b4aaddf88e482e88b64b6);
+            
+        
+
+        marker_8fd742e70af80fbe5fbd37700998bac1.bindPopup(popup_e261401fae80dede9120dad19fc6a015)
+        ;
+
+        
+    
+    
+            marker_8fd742e70af80fbe5fbd37700998bac1.bindTooltip(
+                `<div>
+                     Dharmapuri
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8fd742e70af80fbe5fbd37700998bac1.setIcon(icon_bef9a1d5f1b36d2ea061c6c29093e93c);
+            
+</script>
+</html>

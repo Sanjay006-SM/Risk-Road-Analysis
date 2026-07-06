@@ -1,0 +1,11 @@
+Location_Name,Lat,Lon,Accident_Freq,Severity,Weather,Road_Type,Time,Risk_Score,Recommendation
+Tiruppur,11.1085,77.3411,18,High,Rainy,National Highway,Night,80,"Reduce speed below 50 km/h, use headlights"
+Coimbatore,11.0168,76.9558,12,Medium,Clear,State Highway,Day,45,"Maintain regular speed, stay alert"
+Salem,11.6643,78.1460,7,Low,Fog,District road,Night,70,"Drive slowly, keep fog lights on"
+Trichy,10.7905,78.7047,22,High,Rainy,National Highway,Night,85,"Suggest < 45 km/h, avoid unsafe overtaking"
+Dindigul,10.3673,77.9803,15,Medium,Clear,State Highway,Day,50,"Normal speed, maintain lane discipline"
+Erode,11.3428,77.7274,19,High,Rainy,National Highway,Night,82,"Slow down (under 50), use headlights"
+Pollachi,10.9903,77.3300,9,Low,Clear,Rural road,Day,30,"Regular driving, stay careful"
+Namakkal,11.1271,78.6569,13,Medium,Clear,State Highway,Day,48,"Moderate speed, be alert"
+Karur,10.9570,78.0800,16,Medium,Rainy,National Highway,Evening,60,"Slightly reduce speed, use headlights"
+Dharmapuri,11.2213,78.1652,8,Low,Fog,Rural road,Night,68,"Use fog lights, drive slowly"
